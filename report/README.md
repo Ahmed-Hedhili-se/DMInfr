@@ -11,7 +11,7 @@
 > The main predictions were committed before the runs; the ones that failed are reported below.
 
 Study 1 (the LLaDA-MoE routing study) has its own detailed write-up in
-[`ROUTING_FRAGILITY.md`](ROUTING_FRAGILITY.md). This report covers the whole investigation.
+[`ROUTING_FRAGILITY.md`](https://github.com/Ahmed-Hedhili-se/DMInfr/blob/research/routing-fragility/docs/ROUTING_FRAGILITY.md). This report covers the whole investigation.
 
 ---
 
@@ -223,7 +223,7 @@ All predictions were committed to this repository before the runs they concern.
 
 Corrections made along the way (answer extraction, OLMoE padding, divergence definition, the
 cross-model accuracy rule, an excluded non-reproducing container, runs lost on a lab server) are logged
-with the original verdicts in the study reports under [`research/data/`](../research/data/).
+with the original verdicts in the study reports under [`research/data/`](https://github.com/Ahmed-Hedhili-se/DMInfr/tree/research/routing-fragility/research/data).
 
 ---
 
@@ -244,11 +244,11 @@ with the original verdicts in the study reports under [`research/data/`](../rese
 
 ## 7. Reproducing
 
-- Study reports and raw per-question outputs: [`research/data/`](../research/data/) (checksums in
-  `SHA256SUMS`).
-- Analysis code: [`research/`](../research/).
+- Study reports and raw per-question outputs: [`research/data/`](https://github.com/Ahmed-Hedhili-se/DMInfr/tree/research/routing-fragility/research/data) (checksums in
+  `research/data/SHA256SUMS`).
+- Analysis code: [`research/`](https://github.com/Ahmed-Hedhili-se/DMInfr/tree/research/routing-fragility/research).
 - Headline values are re-derived independently from the raw outputs by
-  [`research/verify_headlines.py`](../research/verify_headlines.py), which does not import the analysis
+  [`research/verify_headlines.py`](https://github.com/Ahmed-Hedhili-se/DMInfr/blob/research/routing-fragility/research/verify_headlines.py), which does not import the analysis
   code.
 
 ## Related work
