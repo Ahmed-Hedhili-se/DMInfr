@@ -24,7 +24,7 @@ Measured on 2× H100 PCIe (full log: [`h100x2_bench.md`](docs/h100x2_bench.md)) 
 - [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) — install, launch, multi-GPU topology, decoding configuration
 - [`docs/h100x2_bench.md`](docs/h100x2_bench.md) — the full 2× H100 validation log: every measurement, the bugs found, and the hypotheses tested and rejected
 - [`docs/INVESTIGATION_LOG.md`](docs/INVESTIGATION_LOG.md) — the correctness investigation, including what was retracted
-- **[`report/README.md`](report/README.md) — research report: *Same accuracy, different answers*, where rounding noise takes hold in diffusion language models**
+- **Blog: [*Same accuracy, different answers*](blog/same-accuracy-different-answers.md)** — what a rounding error does to a diffusion language model, and where it takes hold
 
 ---
 
